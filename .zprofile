@@ -45,6 +45,8 @@ case "$(uname -sr)" in
         export PATH="/Users/ianquah/.local/bin:$PATH"
         ;;
     Linux*)
+        # Added by Antigravity CLI installer
+        export PATH="/home/iq/.local/bin:$PATH"
         ;;
 esac
 

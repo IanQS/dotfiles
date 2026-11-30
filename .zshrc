@@ -141,6 +141,12 @@ case $OSTYPE in
         export PATH='/home/iq/.hunk/bin':"$PATH"
         [ -f "/home/iq/.ghcup/env" ] && . "/home/iq/.ghcup/env" # ghcup-env
 
+        # opencode
+        export PATH=/home/iq/.opencode/bin:$PATH
+
+
+        # Added by Antigravity CLI installer
+        export PATH="/home/iq/.local/bin:$PATH"
         ;;
 esac
 
@@ -155,6 +161,5 @@ function y() {
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
 	command rm -f -- "$tmp"
 }
-
 
 
