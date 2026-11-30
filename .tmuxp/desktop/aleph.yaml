@@ -1,0 +1,9 @@
+session_name: aleph
+windows:
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%62"}}'
+  options: {}
+  panes:
+  - pane
+  start_directory: /home/iq
+  window_name: zsh

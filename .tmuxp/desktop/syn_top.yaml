@@ -1,6 +1,7 @@
 session_name: syn_top
 windows:
-- layout: dae0,230x52,0,0,21
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%37"}}'
   options:
     automatic-rename: false
   panes:
@@ -8,26 +9,19 @@ windows:
     shell_command: claude
   start_directory: /home/iq/research/synapse_topography
   window_name: cli
-- layout: dae3,230x52,0,0,24
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%38"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/iq/research/synapse_topography/results/plots/610236514_mdn_r2
+  window_name: src
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%39"}}'
   options:
     automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: zsh
   start_directory: /home/iq/research/synapse_topography
-  window_name: src
-- layout: adaa,230x52,0,0,149
-  options: {}
-  panes:
-  - focus: 'true'
-    shell_command: zsh
-  start_directory: /home/iq/research/synapse_topography
   window_name: zsh
-- focus: 'true'
-  layout: 6da5,230x52,0,0,272
-  options: {}
-  panes:
-  - focus: 'true'
-    shell_command: bash
-  start_directory: /home/iq/research/synapse_topography
-  window_name: bash

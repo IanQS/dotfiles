@@ -1,0 +1,27 @@
+session_name: cse583
+windows:
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%1"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/iq/classes/cse583_Fall2026
+  window_name: zsh
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%2"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/iq/personal/pets_company_tracker/instructions
+  window_name: zsh
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%3"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/iq/classes/cse583_Fall2026
+  window_name: zsh

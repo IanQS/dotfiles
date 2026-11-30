@@ -1,0 +1,19 @@
+session_name: website
+windows:
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%42"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/iq/personal/ianqs.github.io
+  window_name: zsh
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":114,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%43"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/iq/personal/ianqs.github.io
+  window_name: zsh
