@@ -85,6 +85,7 @@ setopt SHARE_HISTORY HIST_IGNORE_DUPS EXTENDED_HISTORY
 
 # Modern Command Replacements
 alias ls='eza'
+alias agy='~/.local/bin/agy'
 alias rg='rg -i --hidden'
 alias la='eza -lah'
 alias ollamaLogs='journalctl -u ollama --no-pager --follow --pager-end'
@@ -130,6 +131,8 @@ case $OSTYPE in
         [[ ! -r '/Users/ianquah/.opam/opam-init/init.zsh' ]] || source '/Users/ianquah/.opam/opam-init/init.zsh' > /dev/null 2> /dev/null
         alias claude-mem='bun "/Users/ianquah/.claude/plugins/marketplaces/thedotmack/plugin/scripts/worker-service.cjs"'
         [ -f "/Users/ianquah/.ghcup/env" ] && . "/Users/ianquah/.ghcup/env" # ghcup-env
+        # Added by Antigravity CLI installer
+        export PATH="/Users/ianquah/.local/bin:$PATH"
         ;;
     linux*)
         export HELIX_RUNTIME=~/helix/runtime
@@ -152,4 +155,6 @@ function y() {
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
 	command rm -f -- "$tmp"
 }
+
+
 

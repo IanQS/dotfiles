@@ -39,6 +39,10 @@ case "$(uname -sr)" in
           export PATH="/Applications/Emacs.app/Contents/MacOS/bin:$PATH"
           alias emacs="emacs -nw"
         fi
+        # Added by Antigravity
+        export PATH="/Users/ianquah/.antigravity/antigravity/bin:$PATH"
+        # Added by Antigravity CLI installer
+        export PATH="/Users/ianquah/.local/bin:$PATH"
         ;;
     Linux*)
         ;;
@@ -68,5 +72,3 @@ _fzf_comprun() {
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
-# Added by Antigravity
-export PATH="/Users/ianquah/.antigravity/antigravity/bin:$PATH"
