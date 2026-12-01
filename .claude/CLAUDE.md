@@ -56,6 +56,7 @@ Intent first. Lead with the intent: the goal or purpose, and the problem being s
 - Steps and procedures: Simplified Technical English (ASD-STE100). Imperative, one instruction per sentence, active voice, 20 words or fewer per sentence, one meaning per word.
 - Fix unclear antecedents: where more than one noun can compete for a pronoun, just use the noun again to avoid confusing language.
 - Be direct, with non-flowery language. No emojis, no em-dashes.
+- Tables are markdown tables. Write a LaTeX table (`tabular`) only inside manuscript source, or when I ask for LaTeX.
 
 When returning a revision, output only the edited text or code. No preamble, no list of changes, no closing offer to do more. Explain your reasoning only when I explicitly ask.
 
