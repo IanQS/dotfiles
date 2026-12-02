@@ -96,7 +96,7 @@ alias cat='bat'
 alias nvim='hx'
 
 # Development Aliases
-alias ggraph='git-graph -rS'
+alias ggraph='git-graph -rS -m colorful'
 alias gpuWatcher='gpustat -cp --watch'
 
 # Display Management

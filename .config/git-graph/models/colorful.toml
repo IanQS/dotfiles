@@ -1,0 +1,45 @@
+persistence = ["^(master|main|trunk)$"]
+order = [
+    "^tags/.*$",
+    "^(master|main|trunk)$",
+]
+
+# Yellow and cyan are left out of every palette: git-graph hardcodes
+# yellow for commit hashes and cyan for "HEAD ->".
+[terminal_colors]
+matches = [
+    [
+    "^(master|main|trunk)$",
+    ["bright_blue"],
+],
+    [
+    "^tags/.*$",
+    ["bright_white"],
+],
+]
+unknown = [
+    "bright_green",
+    "bright_magenta",
+    "bright_red",
+    "208",
+    "141",
+]
+
+[svg_colors]
+matches = [
+    [
+    "^(master|main|trunk)$",
+    ["blue"],
+],
+    [
+    "^tags/.*$",
+    ["gray"],
+],
+]
+unknown = [
+    "green",
+    "purple",
+    "red",
+    "orange",
+    "turquoise",
+]
