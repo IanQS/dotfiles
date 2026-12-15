@@ -8,38 +8,35 @@ windows:
     shell_command: claude
   start_directory: /home/iq/personal/inference_engine
   window_name: zsh
-- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%47"}}'
-  options: {}
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%2"}}'
+  options:
+    automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: zsh
   start_directory: /home/iq/personal/inference_engine
   window_name: zsh
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%48"}}'
-  options: {}
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%3"}}'
+  options:
+    automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: zsh
   start_directory: /home/iq/personal/inference_engine
   window_name: zsh
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%50"}}'
-  options: {}
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%4"}}'
+  options:
+    automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: claude
   start_directory: /home/iq/personal/tensor_program_optimization
   window_name: claude
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%72"}}'
-  options: {}
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%5"}}'
+  options:
+    automatic-rename: false
   panes:
   - pane
   start_directory: /home/iq/personal/tensor_program_optimization
   window_name: python
-- focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%74"}}'
-  options: {}
-  panes:
-  - focus: 'true'
-    shell_command: zsh
-  start_directory: /home/iq/personal/tensor_program_optimization
-  window_name: zsh

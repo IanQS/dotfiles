@@ -1,6 +1,6 @@
 session_name: syn_top
 windows:
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%59"}}'
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%35"}}'
   options:
     automatic-rename: false
   panes:
@@ -8,7 +8,8 @@ windows:
     shell_command: claude
   start_directory: /home/iq/research/synapse_topography
   window_name: cli
-- layout: '{"V":2,"L":{"t":"p","w":103,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%40"}}'
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%36"}}'
   options:
     automatic-rename: false
   panes:
@@ -16,35 +17,19 @@ windows:
     shell_command: agy
   start_directory: /home/iq/research/synapse_topography
   window_name: agy
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%85"}}'
-  options: {}
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%37"}}'
+  options:
+    automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: zsh
   start_directory: /home/iq/research/synapse_topography
   window_name: zsh
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%91"}}'
-  options: {}
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%38"}}'
+  options:
+    automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: zsh
   start_directory: /home/iq/research/synapse_topography
   window_name: zsh
-- layout: '{"V":2,"L":{"t":"v","w":230,"h":52,"x":0,"y":0,"c":[{"t":"p","w":230,"h":26,"x":0,"y":0,"l":0,"i":1,"I":"%103"},{"t":"p","w":230,"h":25,"x":0,"y":27,"a":true,"i":2,"I":"%105"}]}}'
-  options: {}
-  panes:
-  - shell_command:
-    - cd /home/iq/dotfiles
-    - claude
-  - focus: 'true'
-    shell_command:
-    - cd /home/iq
-    - zsh
-  window_name: zsh
-- focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%106"}}'
-  options: {}
-  panes:
-  - pane
-  start_directory: /home/iq
-  window_name: python

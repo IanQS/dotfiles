@@ -1,7 +1,6 @@
 session_name: ngrad
 windows:
-- focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%18"}}'
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%23"}}'
   options:
     automatic-rename: false
   panes:
@@ -9,7 +8,8 @@ windows:
     shell_command: claude
   start_directory: /home/iq/personal/ngrads
   window_name: claude
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%19"}}'
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%24"}}'
   options:
     automatic-rename: false
   panes:
@@ -17,7 +17,7 @@ windows:
     shell_command: zsh
   start_directory: /home/iq/personal/ngrads
   window_name: yazi
-- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%20"}}'
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%25"}}'
   options:
     automatic-rename: false
   panes:

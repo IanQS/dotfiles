@@ -1,6 +1,6 @@
 session_name: misc
 windows:
-- layout: '{"V":2,"L":{"t":"p","w":114,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%14"}}'
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%19"}}'
   options:
     automatic-rename: false
   panes:
@@ -8,7 +8,7 @@ windows:
     shell_command: htop
   start_directory: /home/iq/research
   window_name: admin
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%15"}}'
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%20"}}'
   options:
     automatic-rename: false
   panes:
@@ -17,7 +17,7 @@ windows:
   start_directory: /home/iq/Documents/Lab Notebook
   window_name: lab_nb
 - focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%54"}}'
+  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%21"}}'
   options:
     automatic-rename: false
   panes:
