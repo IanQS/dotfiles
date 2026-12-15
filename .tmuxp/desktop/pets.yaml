@@ -1,7 +1,7 @@
 session_name: pets
 windows:
 - focus: 'true'
-  layout: '{"V":2,"L":{"t":"v","w":230,"h":52,"x":0,"y":0,"c":[{"t":"p","w":230,"h":26,"x":0,"y":0,"l":0,"i":1,"I":"%21"},{"t":"p","w":230,"h":25,"x":0,"y":27,"a":true,"i":2,"I":"%22"}]}}'
+  layout: '{"V":2,"L":{"t":"v","w":230,"h":52,"x":0,"y":0,"c":[{"t":"p","w":230,"h":26,"x":0,"y":0,"l":0,"i":1,"I":"%22"},{"t":"p","w":230,"h":25,"x":0,"y":27,"a":true,"i":2,"I":"%23"}]}}'
   options:
     automatic-rename: false
   panes:
@@ -10,7 +10,7 @@ windows:
     shell_command: zsh
   start_directory: /home/iq/personal/pets_company_tracker
   window_name: zsh
-- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%23"}}'
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%24"}}'
   options:
     automatic-rename: false
   panes:

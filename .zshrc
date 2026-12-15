@@ -40,7 +40,7 @@ loadTmux() {
 # Save every running tmux session to $TMUXP_SESSIONS_DIR/<session name, lowercased>.yaml
 saveTmux() {
     local -a sessions
-    sessions=(${(f) "$(tmux list-sessions -F '#{session_name}' 2>/dev/null)"})
+    sessions=(${(f)"$(tmux list-sessions -F '#{session_name}' 2>/dev/null)"})
 
     if (( ${#sessions[@]} == 0 )); then
         echo "saveTmux: no running tmux sessions"

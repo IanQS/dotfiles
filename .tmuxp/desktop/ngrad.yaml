@@ -9,7 +9,7 @@ windows:
     shell_command: claude
   start_directory: /home/iq/personal/ngrads
   window_name: claude
-- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%19"}}'
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%19"}}'
   options:
     automatic-rename: false
   panes:
@@ -17,8 +17,9 @@ windows:
     shell_command: zsh
   start_directory: /home/iq/personal/ngrads
   window_name: yazi
-- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%56"}}'
-  options: {}
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%20"}}'
+  options:
+    automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: zsh

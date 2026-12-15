@@ -1,7 +1,7 @@
 session_name: dgn
 windows:
 - focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%5"}}'
+  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%7"}}'
   options:
     automatic-rename: false
   panes:
@@ -9,7 +9,7 @@ windows:
     shell_command: claude
   start_directory: /home/iq/research/dgn_multiclass
   window_name: admin
-- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%57"}}'
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%8"}}'
   options:
     automatic-rename: false
   panes:
@@ -17,8 +17,9 @@ windows:
     shell_command: zsh
   start_directory: /home/iq/research/dgn_multiclass
   window_name: zsh
-- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%58"}}'
-  options: {}
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%9"}}'
+  options:
+    automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: zsh
