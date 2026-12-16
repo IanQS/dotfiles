@@ -1,0 +1,43 @@
+session_name: aleph
+windows:
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%1"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/aleph/llm_understanding
+  window_name: 2.1.331
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%2"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: 2.1.336
+  start_directory: /Users/ianquah/aleph/llm_understanding/inference_engine
+  window_name: CC-codecrafters
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%3"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: hx
+  start_directory: /Users/ianquah/aleph/llm_understanding/inference_engine
+  window_name: codecrafters
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%4"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/aleph/llm_understanding/LLM-Training-Puzzles
+  window_name: train_puzzles
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%5"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: Python
+  start_directory: /Users/ianquah/aleph/educational_materials/knowledge_base
+  window_name: CC-train_puzzles

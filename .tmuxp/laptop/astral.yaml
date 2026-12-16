@@ -1,0 +1,44 @@
+session_name: Astral
+windows:
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%8"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/new_age/library
+  window_name: NAL-Fixup
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%9"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/new_age/library/apps/topos
+  window_name: topos
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%10"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/new_age/library/apps/hde
+  window_name: HDE
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%11"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/new_age/library/apps/astral_projections
+  window_name: astral
+- layout: '{"V":2,"L":{"t":"v","w":209,"h":56,"x":0,"y":0,"c":[{"t":"p","w":209,"h":28,"x":0,"y":0,"l":0,"i":1,"I":"%12"},{"t":"p","w":209,"h":27,"x":0,"y":29,"a":true,"i":2,"I":"%13"}]}}'
+  options:
+    automatic-rename: false
+  panes:
+  - zsh
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/new_age/library/backend_and_website
+  window_name: zsh

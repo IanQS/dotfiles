@@ -1,0 +1,12 @@
+session_name: SEA
+windows:
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"v","w":209,"h":56,"x":0,"y":0,"c":[{"t":"p","w":209,"h":28,"x":0,"y":0,"l":0,"i":1,"I":"%48"},{"t":"p","w":209,"h":27,"x":0,"y":29,"a":true,"i":2,"I":"%49"}]}}'
+  options:
+    automatic-rename: false
+  panes:
+  - zsh
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/wedding_planners
+  window_name: zsh

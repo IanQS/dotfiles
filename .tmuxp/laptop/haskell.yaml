@@ -1,0 +1,35 @@
+session_name: haskell
+windows:
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":103,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%29"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/codecrafters/codecrafters-redis-haskell
+  window_name: hx
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%30"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: stack
+  start_directory: /Users/ianquah/coding_projects/codecrafters/codecrafters-redis-haskell
+  window_name: stack
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%31"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: 2.1.335
+  start_directory: /Users/ianquah/coding_projects/programmer_socks_2027
+  window_name: AoC-Builder
+- layout: '{"V":2,"L":{"t":"p","w":103,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%32"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/programmer_socks_2027
+  window_name: AoC

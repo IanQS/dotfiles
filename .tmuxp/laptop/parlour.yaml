@@ -1,0 +1,37 @@
+session_name: parlour
+windows:
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"v","w":209,"h":56,"x":0,"y":0,"c":[{"t":"h","w":209,"h":27,"x":0,"y":0,"c":[{"t":"p","w":103,"h":27,"x":0,"y":0,"l":2,"i":1,"I":"%38"},{"t":"p","w":105,"h":27,"x":104,"y":0,"l":1,"i":2,"I":"%39"}]},{"t":"h","w":209,"h":28,"x":0,"y":28,"c":[{"t":"p","w":103,"h":28,"x":0,"y":28,"l":0,"i":3,"I":"%40"},{"t":"p","w":105,"h":28,"x":104,"y":28,"a":true,"i":4,"I":"%41"}]}]}}'
+  options:
+    automatic-rename: false
+  panes:
+  - shell_command:
+    - cd /Users/ianquah/coding_projects/parlour
+    - zsh
+  - shell_command:
+    - cd /Users/ianquah/coding_projects/parlour/frontend
+    - zsh
+  - shell_command:
+    - cd /Users/ianquah/coding_projects/parlour
+    - zsh
+  - focus: 'true'
+    shell_command:
+    - cd /Users/ianquah/coding_projects/parlour
+    - zsh
+  window_name: zsh
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%42"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/parlour
+  window_name: zsh
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%43"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /Users/ianquah/coding_projects/parlour
+  window_name: zsh
