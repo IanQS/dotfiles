@@ -1,20 +1,24 @@
 session_name: prh
 windows:
 - focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%31"}}'
+  layout: '{"V":2,"L":{"t":"v","w":209,"h":56,"x":0,"y":0,"c":[{"t":"p","w":209,"h":28,"x":0,"y":0,"l":0,"i":1,"I":"%31"},{"t":"p","w":209,"h":27,"x":0,"y":29,"a":true,"i":2,"I":"%63"}]}}'
+  options:
+    automatic-rename: false
+  panes:
+  - shell_command:
+    - cd /home/iq/research/neuro-prh
+    - claude
+  - focus: 'true'
+    shell_command:
+    - cd /home/iq
+    - zsh
+  window_name: cli
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%32"}}'
   options:
     automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: claude
-  start_directory: /home/iq/research/neuro-prh
-  window_name: cli
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%32"}}'
-  options:
-    automatic-rename: false
-  panes:
-  - focus: 'true'
-    shell_command: zsh
   start_directory: /home/iq/research/neuro-prh
   window_name: marimo_sim_analysis
 - layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%33"}}'
@@ -22,6 +26,6 @@ windows:
     automatic-rename: false
   panes:
   - focus: 'true'
-    shell_command: zsh
+    shell_command: ssh
   start_directory: /home/iq/research/neuro-prh
   window_name: main

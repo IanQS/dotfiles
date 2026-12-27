@@ -1,6 +1,7 @@
 session_name: syn_top
 windows:
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%35"}}'
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%35"}}'
   options:
     automatic-rename: false
   panes:
@@ -8,24 +9,24 @@ windows:
     shell_command: claude
   start_directory: /home/iq/research/synapse_topography
   window_name: cli
-- focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%36"}}'
+- layout: '{"V":2,"L":{"t":"v","w":209,"h":56,"x":0,"y":0,"c":[{"t":"p","w":209,"h":28,"x":0,"y":0,"l":0,"i":1,"I":"%36"},{"t":"p","w":209,"h":27,"x":0,"y":29,"a":true,"i":2,"I":"%60"}]}}'
   options:
     automatic-rename: false
   panes:
-  - focus: 'true'
-    shell_command: agy
-  start_directory: /home/iq/research/synapse_topography
-  window_name: agy
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%37"}}'
-  options:
-    automatic-rename: false
-  panes:
+  - agy
   - focus: 'true'
     shell_command: zsh
   start_directory: /home/iq/research/synapse_topography
+  window_name: agy
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%37"}}'
+  options:
+    automatic-rename: false
+  panes:
+  - focus: 'true'
+    shell_command: hx
+  start_directory: /home/iq/research/synapse_topography
   window_name: zsh
-- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%38"}}'
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%38"}}'
   options:
     automatic-rename: false
   panes:

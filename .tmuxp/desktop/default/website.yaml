@@ -8,11 +8,19 @@ windows:
     shell_command: zsh
   start_directory: /home/iq/personal/ianqs.github.io
   window_name: zsh
-- focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%44"}}'
+- layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%44"}}'
   options:
     automatic-rename: false
   panes:
-  - pane
+  - focus: 'true'
+    shell_command: zsh
   start_directory: /home/iq/personal/ianqs.github.io
+  window_name: zsh
+- focus: 'true'
+  layout: '{"V":2,"L":{"t":"p","w":230,"h":52,"x":0,"y":0,"a":true,"i":1,"I":"%45"}}'
+  options: {}
+  panes:
+  - focus: 'true'
+    shell_command: zsh
+  start_directory: /home/iq/research/instructions
   window_name: zsh

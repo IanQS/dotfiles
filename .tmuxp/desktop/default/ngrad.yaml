@@ -9,7 +9,7 @@ windows:
   start_directory: /home/iq/personal/ngrads
   window_name: claude
 - focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":230,"h":51,"x":0,"y":0,"a":true,"i":1,"I":"%24"}}'
+  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%24"}}'
   options:
     automatic-rename: false
   panes:
