@@ -1,7 +1,7 @@
 session_name: dgns
 windows:
 - focus: 'true'
-  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%24"}}'
+  layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%25"}}'
   options:
     automatic-rename: false
   panes:
@@ -9,8 +9,9 @@ windows:
     shell_command: zsh
   start_directory: /Users/ianquah
   window_name: dgn_multi
-- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%53"}}'
-  options: {}
+- layout: '{"V":2,"L":{"t":"p","w":209,"h":56,"x":0,"y":0,"a":true,"i":1,"I":"%26"}}'
+  options:
+    automatic-rename: false
   panes:
   - focus: 'true'
     shell_command: zsh

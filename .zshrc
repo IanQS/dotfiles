@@ -24,32 +24,46 @@ case $OSTYPE in
         ;;
 esac
 
-# Load every saved tmuxp session for this machine
+# tmux servers (-L socket names) with saved sessions. Plain `tmux` uses the socket "default".
+# loadTmux attaches to the last server listed, so keep default last.
+TMUX_SERVERS=(work default)
+
+# Load every saved tmuxp session for this machine into its server, then attach to the last server
 loadTmux() {
+    local server
     local -a files
-    files=($TMUXP_SESSIONS_DIR/*.yaml(N))
+    for server in "${TMUX_SERVERS[@]}"; do
+        files=($TMUXP_SESSIONS_DIR/$server/*.yaml(N))
 
-    if (( ${#files[@]} == 0 )); then
-        echo "loadTmux: no tmuxp session files found in $TMUXP_SESSIONS_DIR"
-        return 1
-    fi
+        if (( ${#files[@]} == 0 )); then
+            echo "loadTmux: no tmuxp session files found in $TMUXP_SESSIONS_DIR/$server"
+            continue
+        fi
 
-    tmuxp load "${files[@]}"
+        if [[ $server == ${TMUX_SERVERS[-1]} ]]; then
+            tmuxp load -L "$server" "${files[@]}"
+        else
+            tmuxp load -L "$server" -d "${files[@]}"
+        fi
+    done
 }
 
-# Save every running tmux session to $TMUXP_SESSIONS_DIR/<session name, lowercased>.yaml
+# Save every running tmux session to $TMUXP_SESSIONS_DIR/<server>/<session name, lowercased>.yaml
 saveTmux() {
+    local server session
     local -a sessions
-    sessions=(${(f)"$(tmux list-sessions -F '#{session_name}' 2>/dev/null)"})
+    for server in "${TMUX_SERVERS[@]}"; do
+        sessions=(${(f)"$(tmux -L "$server" list-sessions -F '#{session_name}' 2>/dev/null)"})
 
-    if (( ${#sessions[@]} == 0 )); then
-        echo "saveTmux: no running tmux sessions"
-        return 1
-    fi
+        if (( ${#sessions[@]} == 0 )); then
+            echo "saveTmux: no running sessions on tmux server $server"
+            continue
+        fi
 
-    local session
-    for session in "${sessions[@]}"; do
-        tmuxp freeze "$session" -y -o "$TMUXP_SESSIONS_DIR/${session:l}.yaml"
+        mkdir -p "$TMUXP_SESSIONS_DIR/$server"
+        for session in "${sessions[@]}"; do
+            tmuxp freeze -L "$server" "$session" -y -o "$TMUXP_SESSIONS_DIR/$server/${session:l}.yaml"
+        done
     done
 }
 
@@ -94,6 +108,7 @@ alias vim='hx'
 alias top='btm'
 alias cat='bat'
 alias nvim='hx'
+alias wtmux='tmux -L work attach'
 
 # Development Aliases
 alias ggraph='git-graph -rS -m colorful'
